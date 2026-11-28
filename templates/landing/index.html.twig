@@ -1,6 +1,34 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}PDF Signer | Signez vos PDF simplement et gratuitement{% endblock %}
+{% block title %}Signer un PDF gratuitement en ligne | PDF Signer{% endblock %}
+{% block meta_description %}Signez vos PDF gratuitement en ligne, sans compte. Ajoutez plusieurs signatures dessinées, importées ou manuscrites, placez-les librement et téléchargez votre document.{% endblock %}
+{% block og_title %}Signez vos PDF gratuitement et simplement | PDF Signer{% endblock %}
+{% block og_description %}Ajoutez plusieurs signatures à un PDF, placez-les en direct et téléchargez votre document. Gratuit, sans compte et sans historique de fichiers.{% endblock %}
+{% block twitter_title %}Signez vos PDF gratuitement et simplement | PDF Signer{% endblock %}
+{% block twitter_description %}Ajoutez plusieurs signatures à un PDF, placez-les en direct et téléchargez votre document. Gratuit et sans compte.{% endblock %}
+{% block structured_data %}
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "PDF Signer",
+            "url": {{ absolute_url(path('app_pdf_sign_index'))|json_encode|raw }},
+            "description": {{ "Signez vos PDF gratuitement en ligne, sans compte. Ajoutez plusieurs signatures et placez-les librement."|json_encode|raw }},
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Any",
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "EUR"
+            },
+            "creator": {
+                "@type": "Person",
+                "name": "Brayan Tiwa",
+                "url": "https://brayantiwa.me"
+            }
+        }
+    </script>
+{% endblock %}
 
 {% block stylesheets %}
     <style>

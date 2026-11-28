@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#071321"/><stop offset="1" stop-color="#020617"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(486 274 -262 465 922 202)" gradientUnits="userSpaceOnUse"><stop stop-color="#0891b2" stop-opacity=".35"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="613" y="47" width="521" height="548" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1200" height="630" rx="30" fill="url(#bg)"/>
+  <rect width="1200" height="630" rx="30" fill="url(#glow)"/>
+  <path d="M0 530h1200" stroke="#1e293b"/>
+  <g transform="translate(72 58)">
+    <rect width="48" height="48" rx="13" fill="#67e8f9"/>
+    <path d="M13 31c4-1 4-13 7-13 3 0 1 13 4 13 2 0 5-10 7-11 3 0 2 8 5 8 2 0 4-3 7-6" stroke="#082f49" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="62" y="32" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700">pdf<tspan fill="#67e8f9">signer</tspan></text>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="72" y="164" width="338" height="36" rx="18" fill="#164e63" fill-opacity=".42" stroke="#22d3ee" stroke-opacity=".28"/>
+    <circle cx="92" cy="182" r="5" fill="#6ee7b7"/>
+    <text x="108" y="187" fill="#cffafe" font-size="13" font-weight="700" letter-spacing="1.5">GRATUIT · SANS COMPTE · EN LIGNE</text>
+    <text x="72" y="284" fill="#f8fafc" font-size="60" font-weight="700" letter-spacing="-2.8">Signez vos PDF</text>
+    <text x="72" y="354" fill="#67e8f9" font-size="60" font-weight="700" letter-spacing="-2.8">simplement.</text>
+    <text x="75" y="411" fill="#cbd5e1" font-size="21">Ajoutez, placez et redimensionnez vos signatures.</text>
+    <text x="75" y="444" fill="#94a3b8" font-size="18">Vos documents sont traités temporairement.</text>
+  </g>
+  <ellipse cx="868" cy="330" rx="220" ry="205" fill="#22d3ee" fill-opacity=".22" filter="url(#shadow)"/>
+  <g transform="rotate(3 866 314)">
+    <rect x="690" y="104" width="360" height="430" rx="13" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+    <rect x="710" y="124" width="320" height="390" rx="5" fill="#fffefa"/>
+    <rect x="830" y="147" width="80" height="5" rx="2.5" fill="#a5f3fc"/>
+    <text x="870" y="184" fill="#475569" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="2" text-anchor="middle">DOCUMENT À SIGNER</text>
+    <g fill="#e2e8f0"><rect x="746" y="211" width="250" height="6" rx="3"/><rect x="746" y="231" width="229" height="6" rx="3"/><rect x="746" y="251" width="243" height="6" rx="3"/><rect x="746" y="271" width="187" height="6" rx="3"/></g>
+    <g fill="#edf2f7"><rect x="746" y="303" width="250" height="6" rx="3"/><rect x="746" y="323" width="238" height="6" rx="3"/><rect x="746" y="343" width="207" height="6" rx="3"/></g>
+    <path d="M760 431h105M891 431h105" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="760" y="451" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="10">LE CLIENT</text>
+    <text x="891" y="451" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="10">LE SIGNATAIRE</text>
+    <text x="899" y="421" fill="#1d4ed8" font-family="cursive" font-size="28" font-style="italic" transform="rotate(-7 899 421)">Camille R.</text>
+    <rect x="879" y="387" width="127" height="54" rx="7" stroke="#06b6d4" stroke-width="2"/>
+    <circle cx="1006" cy="441" r="6" fill="#06b6d4" stroke="#fff" stroke-width="2"/>
+  </g>
+  <g transform="translate(797 487)">
+    <rect width="220" height="48" rx="13" fill="#020617" stroke="#334155"/>
+    <circle cx="25" cy="24" r="12" fill="#064e3b"/>
+    <path d="m20 24 4 4 7-8" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="29" fill="#d1fae5" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Prêt à télécharger</text>
+  </g>
+  <text x="72" y="579" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-size="14">PDF Signer · L’outil gratuit pour signer vos documents</text>
+</svg>

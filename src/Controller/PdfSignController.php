@@ -206,4 +206,48 @@ final class PdfSignController extends AbstractController
 
         return $this->redirectToRoute('app_pdf_sign_editor');
     }
+
+    #[Route('/robots.txt', name: 'app_robots', methods: ['GET'])]
+    public function robots(Request $request): Response
+    {
+        $content = implode("\n", [
+            'User-agent: *',
+            'Allow: /',
+            'Disallow: /upload',
+            'Disallow: /preview',
+            'Disallow: /reset',
+            'Sitemap: ' . $request->getSchemeAndHttpHost() . '/sitemap.xml',
+            '',
+        ]);
+
+        return new Response($content, Response::HTTP_OK, [
+            'Content-Type' => 'text/plain; charset=UTF-8',
+            'Cache-Control' => 'public, max-age=3600',
+        ]);
+    }
+
+    #[Route('/sitemap.xml', name: 'app_sitemap', methods: ['GET'])]
+    public function sitemap(Request $request): Response
+    {
+        $url = htmlspecialchars(
+            $request->getSchemeAndHttpHost() . $this->generateUrl('app_pdf_sign_index'),
+            ENT_XML1 | ENT_QUOTES,
+            'UTF-8',
+        );
+        $content = <<<XML
+            <?xml version="1.0" encoding="UTF-8"?>
+            <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+              <url>
+                <loc>{$url}</loc>
+                <changefreq>monthly</changefreq>
+                <priority>1.0</priority>
+              </url>
+            </urlset>
+            XML;
+
+        return new Response($content, Response::HTTP_OK, [
+            'Content-Type' => 'application/xml; charset=UTF-8',
+            'Cache-Control' => 'public, max-age=3600',
+        ]);
+    }
 }
